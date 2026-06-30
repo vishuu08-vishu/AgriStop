@@ -1,0 +1,13 @@
+{
+  "recommendations": [
+    "bmewburn.vscode-intelephense-client",
+    "xdebug.php-debug",
+    "ritwickdey.liveserver",
+    "mtxr.sqltools",
+    "mtxr.sqltools-driver-mysql",
+    "ecmelas.html-css",
+    "formulahendry.auto-rename-tag",
+    "usernamehw.errorlens",
+    "eamodio.gitlens"
+  ]
+}

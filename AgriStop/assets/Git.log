@@ -1,0 +1,107 @@
+2026-06-30 23:48:58.049 [info] [main] Log level: Info
+2026-06-30 23:48:58.049 [info] [main] Validating found git in: "C:\Program Files\Git\cmd\git.exe"
+2026-06-30 23:48:58.049 [info] [main] Using git "2.55.0.windows.1" from "C:\Program Files\Git\cmd\git.exe"
+2026-06-30 23:48:58.049 [info] [Model][doInitialScan] Initial repository scan started
+2026-06-30 23:48:58.049 [info] > git rev-parse --show-toplevel [1085ms]
+2026-06-30 23:48:58.205 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [150ms]
+2026-06-30 23:48:58.248 [info] [Model][openRepository] Opened repository (path): c:\xampp\htdocs\AgriStop
+2026-06-30 23:48:58.248 [info] [Model][openRepository] Opened repository (real path): c:\xampp\htdocs\AgriStop
+2026-06-30 23:48:58.248 [info] [Model][openRepository] Opened repository (kind): repository
+2026-06-30 23:48:58.367 [info] > git config --get --local core.virtualfilesystem [111ms]
+2026-06-30 23:48:58.367 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-30 23:48:58.390 [info] > git config --get commit.template [105ms]
+2026-06-30 23:48:58.399 [info] > git rev-parse --show-toplevel [111ms]
+2026-06-30 23:48:58.405 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [91ms]
+2026-06-30 23:48:58.406 [warning] [Git][getBranch] No such branch: main
+2026-06-30 23:48:58.497 [info] > git rev-parse --show-toplevel [93ms]
+2026-06-30 23:48:58.502 [info] > git status -z -uall [90ms]
+2026-06-30 23:48:58.506 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [88ms]
+2026-06-30 23:48:58.587 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [71ms]
+2026-06-30 23:48:58.588 [warning] [Git][getBranch] No such branch: main
+2026-06-30 23:48:58.588 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for main: Error: No such branch: main.
+2026-06-30 23:48:58.589 [info] > git rev-parse --show-toplevel [87ms]
+2026-06-30 23:48:58.590 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-06-30 23:48:58.601 [info] > git config --get commit.template [61ms]
+2026-06-30 23:48:58.603 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [57ms]
+2026-06-30 23:48:58.603 [warning] [Git][getBranch] No such branch: main
+2026-06-30 23:48:58.668 [info] > git status -z -uall [63ms]
+2026-06-30 23:48:58.669 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [59ms]
+2026-06-30 23:48:59.691 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [46ms]
+2026-06-30 23:48:59.692 [info] fatal: bad revision 'refs/heads/main'
+2026-06-30 23:48:59.692 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/main"],"limit":50,"skip":0}': Failed to execute git {
+  "exitCode": 128,
+  "gitCommand": "log",
+  "stdout": "",
+  "stderr": "fatal: bad revision 'refs/heads/main'\n"
+}
+2026-06-30 23:49:00.327 [info] > git check-ignore -v -z --stdin [50ms]
+2026-06-30 23:49:01.379 [info] > git config --get commit.template [60ms]
+2026-06-30 23:49:01.443 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [60ms]
+2026-06-30 23:49:01.443 [warning] [Git][getBranch] No such branch: main
+2026-06-30 23:49:01.516 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [64ms]
+2026-06-30 23:49:01.518 [info] > git status -z -uall [71ms]
+2026-06-30 23:49:03.481 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [41ms]
+2026-06-30 23:49:03.481 [warning] [Git][getBranch] No such branch: main
+2026-06-30 23:49:03.481 [info] > git config --get commit.template [46ms]
+2026-06-30 23:49:03.528 [info] > git status -z -uall [44ms]
+2026-06-30 23:49:03.529 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [42ms]
+2026-06-30 23:49:07.858 [info] > git -c user.useConfigOnly=true commit --quiet --allow-empty-message --file - [47ms]
+2026-06-30 23:49:07.858 [info] Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "vg093761@gmail.com"
+  git config --global user.name "Vishal A V"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: no email was given and auto-detection is disabled
+2026-06-30 23:49:07.911 [info] > git config --get-all user.name [50ms]
+2026-06-30 23:49:08.014 [info] > git config --get commit.template [85ms]
+2026-06-30 23:49:08.014 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [59ms]
+2026-06-30 23:49:08.015 [warning] [Git][getBranch] No such branch: main
+2026-06-30 23:49:08.063 [info] > git status -z -uall [46ms]
+2026-06-30 23:49:08.064 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [44ms]
+2026-06-30 23:50:44.147 [info] > git -c user.useConfigOnly=true commit --quiet --allow-empty-message --file - [46ms]
+2026-06-30 23:50:44.147 [info] Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: no email was given and auto-detection is disabled
+2026-06-30 23:50:44.187 [info] > git config --get-all user.name [37ms]
+2026-06-30 23:50:44.233 [info] > git config --get commit.template [42ms]
+2026-06-30 23:50:44.238 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [45ms]
+2026-06-30 23:50:44.238 [warning] [Git][getBranch] No such branch: main
+2026-06-30 23:50:44.282 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [38ms]
+2026-06-30 23:50:44.283 [info] > git status -z -uall [42ms]
+2026-06-30 23:52:13.266 [info] > git -c user.useConfigOnly=true commit --quiet --allow-empty-message --file - [50ms]
+2026-06-30 23:52:13.266 [info] Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: no email was given and auto-detection is disabled
+2026-06-30 23:52:13.308 [info] > git config --get-all user.name [39ms]
+2026-06-30 23:52:13.402 [info] > git config --get commit.template [90ms]
+2026-06-30 23:52:13.402 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [87ms]
+2026-06-30 23:52:13.402 [warning] [Git][getBranch] No such branch: main
+2026-06-30 23:52:13.445 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [36ms]
+2026-06-30 23:52:13.447 [info] > git status -z -uall [41ms]

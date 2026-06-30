@@ -1,0 +1,23 @@
+{
+  "php.validate.executablePath": "C:/xampp/php/php.exe",
+  "php.executablePath": "C:/xampp/php/php.exe",
+  "sqltools.connections": [
+    {
+      "previewLimit": 50,
+      "driver": "MySQL",
+      "name": "AgroFix DB",
+      "server": "localhost",
+      "port": 3306,
+      "database": "agrofix",
+      "username": "root",
+      "password": "",
+      "connectionValidationQuery": "SELECT 1"
+    }
+  ],
+  "files.associations": {
+    "*.php": "php"
+  },
+  "emmet.includeLanguages": {
+    "php": "html"
+  }
+}
